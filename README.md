@@ -1,4 +1,4 @@
-# portafolio.
+# Portafolio de Hernán Caro
 Portafolio de Hernán Caro, consultor en evaluación y modelación financiera de proyectos. Modelos en Excel de costeo, precios, punto de equilibrio, capacidad y sensibilidad. Los ejemplos usan datos ficticios.
 
 ## Modelo de costeo y punto de equilibrio (datos ficticios)
